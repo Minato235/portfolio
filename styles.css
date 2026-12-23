@@ -787,6 +787,8 @@ line.p-line { fill: none; }
 .letter--blue    { --c: var(--blue);    --c-bg: var(--blue-bg); }
 .letter--teal    { --c: var(--teal);    --c-bg: var(--teal-bg); }
 .letter--magenta { --c: var(--magenta); --c-bg: var(--magenta-bg); }
+.letter--gold    { --c: var(--gold);    --c-bg: var(--gold-bg); }
+a.letter { text-decoration: none; }
 .letter--unwritten {
   --c: var(--muted);
   cursor: default;
