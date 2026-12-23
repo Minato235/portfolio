@@ -190,6 +190,34 @@
     });
   }
 
+  /* ---------- Notebook creature: press its nose ---------- */
+  const nose = document.querySelector(".creature__nose");
+  let audio;
+  if (nose) {
+    nose.addEventListener("click", () => {
+      try {
+        audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+        const t = audio.currentTime;
+        const osc = audio.createOscillator();
+        const gain = audio.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(880, t);
+        osc.frequency.exponentialRampToValueAtTime(1500, t + 0.08);
+        osc.frequency.exponentialRampToValueAtTime(700, t + 0.18);
+        gain.gain.setValueAtTime(0.0001, t);
+        gain.gain.exponentialRampToValueAtTime(0.18, t + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.22);
+        osc.connect(gain).connect(audio.destination);
+        osc.start(t);
+        osc.stop(t + 0.24);
+      } catch (e) {}
+      nose.classList.remove("is-booped");
+      void nose.offsetWidth; // restart the animation on repeated presses
+      nose.classList.add("is-booped");
+      setTimeout(() => nose.classList.remove("is-booped"), 800);
+    });
+  }
+
   /* ---------- Letters: open a reading page ---------- */
   document.querySelectorAll("[data-dialog]").forEach((btn) => {
     const dialog = document.getElementById(btn.dataset.dialog);
@@ -222,7 +250,7 @@
   if (year) year.textContent = new Date().getFullYear();
 
   /* ---------- Scroll reveal ---------- */
-  const revealTargets = document.querySelectorAll(".about, .now__item, .row, .beyond p, .letters__head, .letters__grid li, .letters__outro, .watch__card, .ticket, .never, .contact__big, .contact__actions");
+  const revealTargets = document.querySelectorAll(".about, .now__item, .row, .beyond p, .letters__head, .letters__grid li, .letters__outro, .notebook, .watch__card, .ticket, .never, .contact__big, .contact__actions");
   if ("IntersectionObserver" in window && !reduceMotion) {
     const io = new IntersectionObserver(
       (entries) => {
