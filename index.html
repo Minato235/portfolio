@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asish Kumar Ankam · Engineer, Builder &amp; Writer</title>
+  <meta name="description" content="Asish Kumar Ankam is a network deployment engineer, builder and writer in Northern Virginia, turning small ideas into meaningful products." />
+  <meta name="author" content="Asish Kumar Ankam" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f9f9f9" />
+
+  <meta property="og:title" content="Asish Kumar Ankam · Engineer, Builder &amp; Writer" />
+  <meta property="og:description" content="An engineer by profession, a builder by curiosity." />
+  <meta property="og:type" content="website" />
+  <!-- After deploying, change "og.png" to the full URL, e.g. https://your-site.vercel.app/og.png -->
+  <meta property="og:image" content="og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Asish. Engineer, builder, writer." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="og.png" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Set theme before first paint to avoid a light/dark flash -->
+  <script>
+    (function () {
+      try {
+        var mode = localStorage.getItem("theme");
+        if (mode !== "light" && mode !== "dark") mode = "auto";
+        var theme = mode === "auto" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : mode;
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.dataset.themeMode = mode;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..400&family=Instrument+Serif:ital@0;1&family=Caveat:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <button class="theme-toggle" type="button" aria-label="Theme: Auto. Switch to Light.">
+      <span class="theme-toggle__icons" aria-hidden="true">
+        <svg class="icon icon--sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon icon--moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon icon--auto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </span>
+      <span class="theme-toggle__label" aria-hidden="true">Auto</span>
+    </button>
+
+    <a class="logo" href="#top" aria-label="Asish. Engineer, builder, writer. Back to top">
+      <span class="logo__name" aria-hidden="true">Asish<span class="logo__dot"></span></span>
+      <span class="logo__roles" aria-hidden="true">
+        <span class="logo__lead">the</span>
+        <span class="logo__rotator">
+          <span class="logo__role logo__role--blue is-active">engineer</span>
+          <span class="logo__role logo__role--teal">builder</span>
+          <span class="logo__role logo__role--magenta">writer</span>
+          <span class="logo__role logo__role--gold">curious learner</span>
+        </span>
+      </span>
+    </a>
+
+    <button class="icon-btn copy-email" type="button" data-email="darkaashe+1@gmail.com" aria-label="Copy email address">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    </button>
+  </header>
+
+  <!-- ============ SECTION PILLS ============ -->
+  <nav class="pills" aria-label="Sections">
+    <a class="pill pill--blue" href="#about">
+      <span class="pill__name">About</span>
+      <span class="pill__caption">Who I am</span>
+    </a>
+    <a class="pill pill--teal" href="#now">
+      <span class="pill__name">Now</span>
+      <span class="pill__caption">What I'm up to</span>
+    </a>
+    <a class="pill pill--magenta" href="#work">
+      <span class="pill__name">Work</span>
+      <span class="pill__caption">Things I'm building</span>
+    </a>
+    <a class="pill pill--gold" href="#beyond">
+      <span class="pill__name">Beyond</span>
+      <span class="pill__caption">Letters &amp; anime</span>
+    </a>
+    <a class="pill pill--orange" href="#contact">
+      <span class="pill__name">Contact</span>
+      <span class="pill__caption">Say hello</span>
+    </a>
+  </nav>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero__graphic" aria-hidden="true">
+        <svg viewBox="0 0 24 24" data-color="blue" class="shape shape--blue is-active">
+          <path d="M12 0 15 9 24 12 15 15 12 24 9 15 0 12 9 9z"/>
+        </svg>
+        <svg viewBox="0 0 24 24" data-color="teal" class="shape shape--teal">
+          <path d="M2 24V12a10 10 0 0 1 20 0v12z"/>
+        </svg>
+        <svg viewBox="0 0 24 24" data-color="magenta" class="shape shape--magenta">
+          <circle cx="12" cy="6" r="6"/><circle cx="12" cy="18" r="6"/><circle cx="6" cy="12" r="6"/><circle cx="18" cy="12" r="6"/>
+        </svg>
+        <svg viewBox="0 0 24 24" data-color="gold" class="shape shape--gold">
+          <path d="M12 0 24 21H0z"/>
+        </svg>
+        <svg viewBox="0 0 24 24" data-color="orange" class="shape shape--orange">
+          <rect x="0" y="0" width="24" height="24" rx="7"/>
+        </svg>
+      </div>
+      <div class="hero__text">
+        <h1 id="hero-title">
+          <span class="hero__hi">Yo! Asish here. Glad you stopped by.</span>
+          <span class="hero__line">An engineer by profession, a <span class="hero__hand">builder</span> by <em>curiosity</em>.</span>
+        </h1>
+        <p class="hero__sub">
+          I enjoy understanding how things work, solving real-world problems
+          and turning small ideas into meaningful products.
+        </p>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to About">
+        <span>Scroll</span>
+        <span class="scroll-hint__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <h2 id="about-title" class="section__label section__label--blue">About</h2>
+      <div class="about">
+        <div class="about__bio">
+          <p class="about__lead">
+            Networking at AWS.
+            <span class="about__soft">Rooted in <em>computer science</em>, <em>optical networks</em> and <em>infrastructure</em>.</span>
+          </p>
+          <p class="about__body">
+            Outside of work, I enjoy <span class="hl-hand">building experimental products</span>,
+            exploring technology and learning about <span class="squiggle squiggle--teal">startups</span>.
+            I'm driven by <em class="hl-serif">curiosity</em> and the desire to create
+            <span class="hl-mark hl-mark--magenta">something meaningful</span>. I also enjoy
+            <span class="hl-mark hl-mark--blue">writing</span>, <span class="hl-mark hl-mark--teal">travelling</span>
+            and discovering <em class="hl-serif">new perspectives</em>.
+          </p>
+        </div>
+        <div class="about__meta">
+          <p class="status">
+            <span class="status__dot" aria-hidden="true"></span>
+            Building things. Exploring ideas.
+          </p>
+          <dl class="facts">
+            <div><dt>Role</dt><dd>Network Deployment Engineer · Builder · Writer</dd></div>
+            <div><dt>Based in</dt><dd>Northern Virginia, USA · <time id="local-time">--:--</time> ET</dd></div>
+          </dl>
+          <ul class="links">
+            <li><a href="https://github.com/Minato235" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+            <!-- Add when ready:
+            <li><a href="https://open.spotify.com/user/YOUR-ID" target="_blank" rel="noopener noreferrer">Spotify <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://x.com/YOUR-HANDLE" target="_blank" rel="noopener noreferrer">X <span aria-hidden="true">↗</span></a></li>
+            -->
+            <li><a href="mailto:darkaashe+1@gmail.com">Email <span aria-hidden="true">↗</span></a></li>
+            <li><span class="links__soon">Substack · soon</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOW ============ -->
+    <section id="now" class="section" aria-labelledby="now-title">
+      <h2 id="now-title" class="section__label section__label--teal">Now</h2>
+      <ul class="now">
+        <li class="now__item">
+          <span class="tag tag--blue">Building</span>
+          <p><strong>CueFlick</strong>, a lightweight browser extension for real-time transcription.</p>
+        </li>
+        <li class="now__item">
+          <span class="tag tag--teal">Reading</span>
+          <p>Startup stories, founder journeys and product ideas.</p>
+        </li>
+        <li class="now__item">
+          <span class="tag tag--magenta">Learning</span>
+          <p>Network engineering, AI, automation and product development.</p>
+        </li>
+        <li class="now__item">
+          <span class="tag tag--gold">Exploring</span>
+          <p>Entrepreneurship, creative writing and financial markets.</p>
+        </li>
+        <li class="now__item">
+          <span class="tag tag--orange">Fuelled by</span>
+          <p>The GOAT Caramel Macchiato at Paris Baguette. <span aria-hidden="true">☕</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section id="work" class="section" aria-labelledby="work-title">
+      <h2 id="work-title" class="section__label section__label--magenta">Work</h2>
+      <div class="index">
+        <details class="row row--blue" name="project">
+          <summary>
+            <span class="row__title">CueFlick</span>
+            <span class="row__kind">Chrome Extension · In development</span>
+            <span class="row__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="row__content">
+            <div class="row__picture">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of CueFlick: a browser with a live transcript panel" xmlns="http://www.w3.org/2000/svg">
+                <rect class="p-bg p-line" x="10" y="10" width="300" height="180" rx="10"/>
+                <line class="p-line" x1="10" y1="32" x2="310" y2="32"/>
+                <circle class="p-soft" cx="24" cy="21" r="3.5"/><circle class="p-soft" cx="35" cy="21" r="3.5"/><circle class="p-soft" cx="46" cy="21" r="3.5"/>
+                <rect class="p-panel" x="62" y="15" width="150" height="12" rx="6"/>
+                <rect class="p-acc" x="284" y="14" width="16" height="14" rx="4"/>
+                <rect class="p-onacc" x="289" y="18" width="2" height="6" rx="1"/><rect class="p-onacc" x="293" y="16.5" width="2" height="9" rx="1"/>
+
+                <rect class="p-panel" x="22" y="42" width="138" height="92" rx="8"/>
+                <circle class="p-soft" cx="62" cy="78" r="13"/><path class="p-soft" d="M40 118a22 18 0 0 1 44 0z"/>
+                <circle class="p-soft" cx="120" cy="78" r="13"/><path class="p-soft" d="M98 118a22 18 0 0 1 44 0z"/>
+                <rect class="p-soft" x="22" y="144" width="110" height="7" rx="3.5"/>
+                <rect class="p-soft" x="22" y="158" width="74" height="7" rx="3.5"/>
+
+                <rect class="p-panel" x="170" y="42" width="130" height="138" rx="8"/>
+                <circle class="p-live" cx="182" cy="55" r="3.5"/>
+                <text class="p-text" x="190" y="58" font-size="8" font-weight="600">Live transcript</text>
+                <rect class="p-acc" x="268" y="49" width="24" height="12" rx="6"/>
+                <text class="p-ontext" x="280" y="57.5" font-size="6.5" font-weight="600" text-anchor="middle">Copy</text>
+
+                <rect class="p-bg" x="180" y="70" width="96" height="20" rx="8"/>
+                <rect class="p-soft" x="186" y="76" width="70" height="3" rx="1.5"/><rect class="p-soft" x="186" y="82" width="48" height="3" rx="1.5"/>
+                <rect class="p-acc" x="194" y="96" width="96" height="20" rx="8"/>
+                <rect class="p-onacc" x="200" y="102" width="76" height="3" rx="1.5"/><rect class="p-onacc" x="200" y="108" width="52" height="3" rx="1.5"/>
+                <rect class="p-bg" x="180" y="122" width="80" height="14" rx="7"/>
+                <rect class="p-soft" x="186" y="127.5" width="56" height="3" rx="1.5"/>
+                <g class="wave"><rect class="p-acc" x="182.0" y="158.0" width="3.2" height="8" rx="1.6" style="animation-delay:0.00s"/><rect class="p-acc" x="188.4" y="154.0" width="3.2" height="16" rx="1.6" style="animation-delay:0.07s"/><rect class="p-acc" x="194.8" y="150.0" width="3.2" height="24" rx="1.6" style="animation-delay:0.14s"/><rect class="p-acc" x="201.2" y="156.0" width="3.2" height="12" rx="1.6" style="animation-delay:0.21s"/><rect class="p-acc" x="207.6" y="148.0" width="3.2" height="28" rx="1.6" style="animation-delay:0.28s"/><rect class="p-acc" x="214.0" y="153.0" width="3.2" height="18" rx="1.6" style="animation-delay:0.35s"/><rect class="p-acc" x="220.4" y="157.0" width="3.2" height="10" rx="1.6" style="animation-delay:0.42s"/><rect class="p-acc" x="226.8" y="151.0" width="3.2" height="22" rx="1.6" style="animation-delay:0.49s"/><rect class="p-acc" x="233.2" y="147.0" width="3.2" height="30" rx="1.6" style="animation-delay:0.56s"/><rect class="p-acc" x="239.6" y="155.0" width="3.2" height="14" rx="1.6" style="animation-delay:0.63s"/><rect class="p-acc" x="246.0" y="152.0" width="3.2" height="20" rx="1.6" style="animation-delay:0.70s"/><rect class="p-acc" x="252.4" y="149.0" width="3.2" height="26" rx="1.6" style="animation-delay:0.77s"/><rect class="p-acc" x="258.8" y="156.0" width="3.2" height="12" rx="1.6" style="animation-delay:0.84s"/><rect class="p-acc" x="265.2" y="153.0" width="3.2" height="18" rx="1.6" style="animation-delay:0.91s"/><rect class="p-acc" x="271.6" y="158.0" width="3.2" height="8" rx="1.6" style="animation-delay:0.98s"/><rect class="p-acc" x="278.0" y="154.0" width="3.2" height="16" rx="1.6" style="animation-delay:1.05s"/><rect class="p-acc" x="284.4" y="150.0" width="3.2" height="24" rx="1.6" style="animation-delay:1.12s"/></g>
+              </svg>
+            </div>
+            <div class="row__body">
+              <p>When there's a language barrier, salespeople in insurance, car repair and other fields can take advantage of people. CueFlick transcribes the conversation in real time, so you can follow what's actually being said and copy it for later.</p>
+              <ul class="tags" aria-label="Tech stack"><li>TypeScript</li><li>Whisper AI</li><li>Chrome APIs</li><li>Playwright</li></ul>
+              <p class="row__status">Not on GitHub yet. Coming soon.</p>
+            </div>
+          </div>
+        </details>
+        <details class="row row--teal" name="project">
+          <summary>
+            <span class="row__title">Range Radar</span>
+            <span class="row__kind">Quantitative Research · Experimental</span>
+            <span class="row__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="row__content">
+            <div class="row__picture">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of Range Radar: a stock chart with a highlighted trading range" xmlns="http://www.w3.org/2000/svg">
+                <rect class="p-bg p-line" x="10" y="10" width="300" height="180" rx="10"/>
+                <text class="p-text" x="24" y="32" font-size="10" font-weight="600">SPY</text>
+                <text class="p-acc" x="48" y="32" font-size="9" font-weight="600">+2.4%</text>
+                <g class="p-line" stroke-dasharray="2 4"><line x1="22" y1="70" x2="298" y2="70"/><line x1="22" y1="110" x2="298" y2="110"/><line x1="22" y1="150" x2="298" y2="150"/></g>
+                <rect class="p-band" x="22" y="108" width="276" height="52" rx="4"/>
+                <g class="p-stroke-acc" stroke-dasharray="5 4"><line x1="22" y1="108" x2="298" y2="108"/><line x1="22" y1="160" x2="298" y2="160"/></g>
+                <g><line class="p-stroke-acc" x1="36.0" y1="138.2" x2="36.0" y2="153.9"/><rect class="p-acc" x="32.0" y="145.1" width="8" height="4.9" rx="1.5"/><line class="p-stroke-acc" x1="51.5" y1="127.9" x2="51.5" y2="151.3"/><rect class="p-acc" x="47.5" y="133.1" width="8" height="12.0" rx="1.5"/><line class="p-stroke-acc" x1="67.0" y1="117.5" x2="67.0" y2="139.1"/><rect class="p-acc" x="63.0" y="120.7" width="8" height="12.4" rx="1.5"/><line class="p-stroke-acc" x1="82.5" y1="115.3" x2="82.5" y2="124.1"/><rect class="p-acc" x="78.5" y="118.9" width="8" height="2.0" rx="1.5"/><line class="p-stroke-acc" x1="98.0" y1="113.0" x2="98.0" y2="126.8"/><rect class="p-acc" x="94.0" y="116.7" width="8" height="2.1" rx="1.5"/><line class="p-stroke-acc" x1="113.5" y1="107.3" x2="113.5" y2="123.5"/><rect class="p-acc" x="109.5" y="116.0" width="8" height="2.0" rx="1.5"/><line class="p-stroke-muted" x1="129.0" y1="107.1" x2="129.0" y2="123.5"/><rect class="p-muted" x="125.0" y="116.0" width="8" height="2.2" rx="1.5"/><line class="p-stroke-acc" x1="144.5" y1="111.3" x2="144.5" y2="126.3"/><rect class="p-acc" x="140.5" y="116.0" width="8" height="2.2" rx="1.5"/><line class="p-stroke-muted" x1="160.0" y1="111.1" x2="160.0" y2="119.7"/><rect class="p-muted" x="156.0" y="116.0" width="8" height="2.0" rx="1.5"/><line class="p-stroke-muted" x1="175.5" y1="109.5" x2="175.5" y2="128.9"/><rect class="p-muted" x="171.5" y="116.0" width="8" height="8.9" rx="1.5"/><line class="p-stroke-muted" x1="191.0" y1="118.6" x2="191.0" y2="134.0"/><rect class="p-muted" x="187.0" y="124.9" width="8" height="3.9" rx="1.5"/><line class="p-stroke-acc" x1="206.5" y1="112.3" x2="206.5" y2="132.1"/><rect class="p-acc" x="202.5" y="116.5" width="8" height="12.2" rx="1.5"/><line class="p-stroke-muted" x1="222.0" y1="111.6" x2="222.0" y2="127.1"/><rect class="p-muted" x="218.0" y="116.5" width="8" height="5.1" rx="1.5"/><line class="p-stroke-muted" x1="237.5" y1="116.8" x2="237.5" y2="129.7"/><rect class="p-muted" x="233.5" y="121.6" width="8" height="2.4" rx="1.5"/><line class="p-stroke-muted" x1="253.0" y1="119.5" x2="253.0" y2="139.4"/><rect class="p-muted" x="249.0" y="123.9" width="8" height="8.2" rx="1.5"/><line class="p-stroke-muted" x1="268.5" y1="123.9" x2="268.5" y2="140.4"/><rect class="p-muted" x="264.5" y="132.2" width="8" height="2.1" rx="1.5"/><line class="p-stroke-muted" x1="284.0" y1="125.4" x2="284.0" y2="145.4"/><rect class="p-muted" x="280.0" y="134.3" width="8" height="6.4" rx="1.5"/></g>
+                <rect class="p-acc" x="22" y="172" width="58" height="11" rx="5.5"/>
+                <text class="p-ontext" x="51" y="180" font-size="6.5" font-weight="600" text-anchor="middle">Backtest ▸</text>
+                <g transform="translate(276 36)">
+                  <circle class="p-panel" r="18"/><circle class="p-stroke-acc" r="12" opacity=".5"/><circle class="p-stroke-acc" r="6" opacity=".5"/>
+                  <path class="p-acc sweep" d="M0 0L0 -18A18 18 0 0 1 15.6 -9Z" opacity=".55"/>
+                  <circle class="p-acc" cx="7" cy="-6" r="2"/>
+                </g>
+              </svg>
+            </div>
+            <div class="row__body">
+              <p>I wanted to test my trading ideas on stock and index charts, so I built a simple, low-cost way to do it: explore price patterns, backtest strategies and look at how markets behaved in the past.</p>
+              <ul class="tags" aria-label="Tech stack"><li>Python</li><li>FastAPI</li><li>React</li><li>Pandas</li><li>SQLite</li><li>Plotly</li></ul>
+              <p class="row__links">
+                <a href="https://github.com/Minato235/range-radar" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+              </p>
+            </div>
+          </div>
+        </details>
+        <details class="row row--magenta" name="project">
+          <summary>
+            <span class="row__title">NetflixGPT</span>
+            <span class="row__kind">Web App · UI clone</span>
+            <span class="row__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="row__content">
+            <div class="row__picture">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of NetflixGPT: a streaming app home screen with a trailer banner" xmlns="http://www.w3.org/2000/svg">
+                <defs><clipPath id="nf-clip"><rect x="10" y="34" width="300" height="102"/></clipPath><linearGradient id="nf-fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#141414"/><stop offset=".65" stop-color="#141414" stop-opacity="0"/></linearGradient></defs>
+                <rect fill="#141414" x="10" y="10" width="300" height="180" rx="10"/>
+                <g clip-path="url(#nf-clip)"><rect class="nf-hero" x="10" y="34" width="300" height="102"/>
+                <circle fill="#000" opacity=".18" cx="250" cy="70" r="44"/><circle fill="#000" opacity=".14" cx="285" cy="110" r="30"/></g>
+                <rect fill="url(#nf-fade)" x="10" y="34" width="300" height="102"/>
+                <text x="24" y="27" font-size="11" font-weight="800" fill="#e50914" letter-spacing=".5">NETFLIX<tspan fill="#fff" font-weight="600">GPT</tspan></text>
+                <rect fill="#fff" opacity=".14" x="238" y="17" width="58" height="12" rx="6"/>
+                <text x="267" y="25.5" font-size="6.5" fill="#fff" text-anchor="middle">✦ GPT Search</text>
+                <rect fill="#fff" x="24" y="58" width="96" height="10" rx="2"/>
+                <rect fill="#fff" opacity=".55" x="24" y="74" width="120" height="4" rx="2"/><rect fill="#fff" opacity=".55" x="24" y="82" width="90" height="4" rx="2"/>
+                <g class="nf-play"><rect fill="#fff" x="24" y="96" width="44" height="16" rx="3"/><path fill="#141414" d="M32 100l7 4-7 4z"/>
+                <text x="44" y="107" font-size="7" font-weight="700" fill="#141414">Play</text></g>
+                <rect fill="#fff" opacity=".2" x="72" y="96" width="50" height="16" rx="3"/>
+                <text x="97" y="107" font-size="7" font-weight="600" fill="#fff" text-anchor="middle">Trailer</text>
+                <text x="24" y="141" font-size="7" font-weight="600" fill="#fff" opacity=".8">Trending now</text>
+                <rect class="nf-thumb0" x="24" y="146" width="50" height="30" rx="4"/><rect class="nf-thumb1" x="80" y="146" width="50" height="30" rx="4"/><rect class="nf-thumb2" x="136" y="146" width="50" height="30" rx="4"/><rect class="nf-thumb0" x="192" y="146" width="50" height="30" rx="4"/><rect class="nf-thumb1" x="248" y="146" width="50" height="30" rx="4"/>
+              </svg>
+            </div>
+            <div class="row__body">
+              <p>A clone of the Netflix interface. It plays trailers only, not full videos.</p>
+              <ul class="tags" aria-label="Tech stack"><li>React</li><li>Redux</li><li>Firebase</li><li>OpenAI API</li></ul>
+              <p class="row__links">
+                <a href="https://github.com/Minato235/netflix-gpt" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+              </p>
+            </div>
+          </div>
+        </details>
+        <details class="row row--gold" name="project">
+          <summary>
+            <span class="row__title">Tindog</span>
+            <span class="row__kind">Website · Just for fun</span>
+            <span class="row__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="row__content">
+            <div class="row__picture">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of Tindog: a phone showing a dog profile with like and pass buttons" xmlns="http://www.w3.org/2000/svg">
+                <rect class="p-bg p-line" x="10" y="10" width="300" height="180" rx="10"/>
+                <g class="float"><path class="p-acc" transform="translate(70 62) scale(1.6)" d="M0 -2.5C-2.5 -7 -9 -4 -5.5 1L0 6L5.5 1C9 -4 2.5 -7 0 -2.5Z" opacity=".7"/></g>
+                <g class="float" style="animation-delay:-1.2s"><path class="p-soft" transform="translate(250 92) scale(2.2)" d="M0 -2.5C-2.5 -7 -9 -4 -5.5 1L0 6L5.5 1C9 -4 2.5 -7 0 -2.5Z"/></g>
+                <g class="float" style="animation-delay:-2s"><path class="p-acc" transform="translate(96 140) scale(1)" d="M0 -2.5C-2.5 -7 -9 -4 -5.5 1L0 6L5.5 1C9 -4 2.5 -7 0 -2.5Z" opacity=".5"/></g>
+                <g class="float" style="animation-delay:-.6s"><path class="p-acc" transform="translate(232 150) scale(1.3)" d="M0 -2.5C-2.5 -7 -9 -4 -5.5 1L0 6L5.5 1C9 -4 2.5 -7 0 -2.5Z" opacity=".6"/></g>
+
+                <rect class="p-panel p-stroke-ink" x="118" y="16" width="84" height="170" rx="14"/>
+                <rect class="p-ink" x="148" y="21" width="24" height="4" rx="2"/>
+                <rect class="p-soft" x="128" y="36" width="64" height="94" rx="8" transform="rotate(-6 160 83)" opacity=".6"/>
+                <rect class="p-soft" x="128" y="34" width="64" height="94" rx="8"/>
+                <ellipse class="p-acc" cx="145" cy="66" rx="7" ry="14" transform="rotate(20 145 66)"/>
+                <ellipse class="p-acc" cx="175" cy="66" rx="7" ry="14" transform="rotate(-20 175 66)"/>
+                <circle class="p-bg" cx="160" cy="78" r="20"/>
+                <circle class="p-ink" cx="153" cy="74" r="2.4"/><circle class="p-ink" cx="167" cy="74" r="2.4"/>
+                <ellipse class="p-ink" cx="160" cy="83" rx="4" ry="3"/>
+                <path class="p-stroke-ink" d="M156 88q4 4 8 0" stroke-linecap="round"/>
+                <text class="p-text" x="134" y="118" font-size="9" font-weight="700">Biscuit, 3</text>
+                <text class="p-muted" x="134" y="125" font-size="5.5">Loves long walks &amp; belly rubs</text>
+                <circle class="p-bg p-stroke-muted" cx="142" cy="154" r="11"/>
+                <path class="p-stroke-muted" d="M138 150l8 8M146 150l-8 8" stroke-linecap="round" stroke-width="2"/>
+                <circle class="p-acc" cx="178" cy="154" r="11"/>
+                <g transform="translate(178 154)"><path class="p-onacc beat" d="M0 -2.5C-2.5 -7 -9 -4 -5.5 1L0 6L5.5 1C9 -4 2.5 -7 0 -2.5Z"/></g>
+              </svg>
+            </div>
+            <div class="row__body">
+              <p>A dating website for dogs.</p>
+              <ul class="tags" aria-label="Tech stack"><li>HTML</li></ul>
+              <p class="row__links">
+                <a href="https://github.com/Minato235/Tindog" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+              </p>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ BEYOND ENGINEERING ============ -->
+    <section id="beyond" class="section" aria-labelledby="beyond-title">
+      <h2 id="beyond-title" class="section__label section__label--gold">Beyond engineering</h2>
+      <div class="beyond">
+        <p class="beyond__lead">Not everything I love revolves around <span class="squiggle">technology</span>.</p>
+        <p class="beyond__body">
+          I'm drawn to <em class="hl-serif">stories</em>, <span class="hl-hand">handwritten letters</span>
+          and <span class="hl-quiet">the emotions that often go unspoken.</span>
+          I enjoy <span class="hl-mark hl-mark--magenta">creative writing</span>,
+          <span class="hl-mark hl-mark--teal">travelling</span>,
+          <span class="hl-mark hl-mark--blue">exploring new places</span>
+          and supporting <button class="barca" type="button" aria-label="FC Barcelona. Visca Barça!">FC Barcelona</button>.
+        </p>
+      </div>
+
+      <div class="letters" aria-labelledby="letters-title">
+        <header class="letters__head">
+          <p class="letters__eyebrow">The human side</p>
+          <h3 id="letters-title" class="letters__title">Letters that stayed with me.</h3>
+          <p class="letters__sub">Some words stay long after the story ends.</p>
+        </header>
+
+        <ul class="letters__grid">
+          <li>
+            <button class="letter letter--blue" type="button" data-dialog="letter-karwaan">
+              <span class="letter__no">Letter 01</span>
+              <span class="letter__glimpse">“…these days, ‘not bad’ is pretty great.”</span>
+              <span class="letter__title">A father's letter</span>
+              <span class="letter__source">Karwaan</span>
+              <span class="letter__open" aria-hidden="true">Read ↗</span>
+            </button>
+          </li>
+          <li>
+            <button class="letter letter--teal" type="button" data-dialog="letter-kiterunner">
+              <span class="letter__no">Letter 02</span>
+              <span class="letter__glimpse">“…you will find an old faithful friend waiting for you.”</span>
+              <span class="letter__title">For Amir</span>
+              <span class="letter__source">The Kite Runner</span>
+              <span class="letter__open" aria-hidden="true">Read ↗</span>
+            </button>
+          </li>
+          <li>
+            <button class="letter letter--magenta" type="button" data-dialog="letter-feynman">
+              <span class="letter__no">Letter 03</span>
+              <span class="letter__glimpse">“I love my wife. My wife is dead.”</span>
+              <span class="letter__title">To Arline, with love</span>
+              <span class="letter__source">Richard Feynman</span>
+              <span class="letter__open" aria-hidden="true">Read ↗</span>
+            </button>
+          </li>
+          <li>
+            <div class="letter letter--unwritten">
+              <span class="letter__no">Letter 04</span>
+              <span class="letter__glimpse letter__glimpse--note">Dear future me,</span>
+              <span class="letter__title">Yet to be written</span>
+              <span class="letter__source">Perhaps one day, a few letters of my own.</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="letters__outro">
+          <p>There's something beautiful about letters. They preserve feelings that conversations sometimes fail to express.</p>
+          <p>Someday, I hope to have a collection of my own: letters to people I love, people I've been and the person I'm yet to become.</p>
+        </div>
+      </div>
+
+
+      <!-- ============ ANIME ============ -->
+      <div class="watch" aria-labelledby="watch-title">
+        <header class="letters__head">
+          <p class="letters__eyebrow">Off-screen hours</p>
+          <h3 id="watch-title" class="letters__title">Stories I keep coming back to.</h3>
+          <p class="letters__sub">Anime and films that stayed long after the credits.</p>
+        </header>
+
+        <div class="watch__grid">
+          <article class="watch__card watch__card--hero">
+            <p class="watch__label">The long one</p>
+            <p class="watch__big">Naruto</p>
+            <p class="watch__meta">720 episodes, counting Shippuden.</p>
+            <span class="watch__swirl" aria-hidden="true"></span>
+          </article>
+
+          <article class="watch__card watch__card--blue">
+            <p class="watch__label">Favourites</p>
+            <ul class="chips">
+              <li>Attack on Titan</li><li>Vinland Saga</li><li>Monster</li><li>Death Note</li>
+              <li>Solo Leveling</li><li>One-Punch Man</li><li>Mob Psycho 100</li>
+            </ul>
+          </article>
+
+          <article class="watch__card watch__card--teal">
+            <p class="watch__label">Sports</p>
+            <ul class="chips">
+              <li>Haikyu!!</li><li>Aoashi</li><li>Hajime no Ippo</li><li>Rising Impact</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="watch__label watch__label--row">Films</p>
+        <ul class="tickets">
+          <li class="ticket ticket--blue"><span class="ticket__no">Admit one</span><span class="ticket__title">5 Centimeters per Second</span></li>
+          <li class="ticket ticket--magenta"><span class="ticket__no">Admit one</span><span class="ticket__title">Your Name</span></li>
+          <li class="ticket ticket--gold"><span class="ticket__no">Admit one</span><span class="ticket__title">Suzume</span></li>
+          <li class="ticket ticket--teal"><span class="ticket__no">Admit one</span><span class="ticket__title">A Silent Voice</span></li>
+        </ul>
+
+        <article class="never">
+          <span class="never__icon" aria-hidden="true">💔</span>
+          <div>
+            <p class="watch__label">Loved it. Can't watch it again.</p>
+            <p class="never__title">Grave of the Fireflies</p>
+            <p class="never__note">Too heartbreaking to sit through twice.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Reading pages: personal reflections, not the original letters -->
+      <dialog id="letter-karwaan" class="reader reader--blue" aria-labelledby="letter-karwaan-title">
+        <button class="reader__close" type="button" data-close aria-label="Close">×</button>
+        <p class="letter__no">Letter 01 · Karwaan</p>
+        <h4 id="letter-karwaan-title" class="reader__title">A father's letter</h4>
+        <div class="reader__body">
+          <blockquote class="reader__glimpse">
+            <p>I don't know if my dad was good. But I can say now that he wasn't bad.</p>
+            <p>And these days, “not bad” is pretty great.</p>
+            <footer>Avinash, in <cite>Karwaan</cite> (2018)</footer>
+          </blockquote>
+          <p>The letter at the end of the movie.</p>
+          <p>It's a reflection on unspoken emotions, on relationships, and on how we sometimes come to understand someone only after they're gone.</p>
+        </div>
+        <p class="reader__source">
+          <a href="https://en.wikipedia.org/wiki/Karwaan" target="_blank" rel="noopener noreferrer">About the film, Karwaan (2018) <span aria-hidden="true">↗</span></a>
+        </p>
+      </dialog>
+
+      <dialog id="letter-kiterunner" class="reader reader--teal" aria-labelledby="letter-kiterunner-title">
+        <button class="reader__close" type="button" data-close aria-label="Close">×</button>
+        <p class="letter__no">Letter 02 · The Kite Runner</p>
+        <h4 id="letter-kiterunner-title" class="reader__title">For Amir</h4>
+        <div class="reader__body">
+          <blockquote class="reader__glimpse">
+            <p>If you do, you will find an old faithful friend waiting for you.</p>
+            <footer>Hassan, in <cite>The Kite Runner</cite> by Khaled Hosseini</footer>
+          </blockquote>
+          <p>Hassan's letter to Amir.</p>
+          <p>I love it for its innocence, loyalty and forgiveness, and for how it shows that a single day can change an entire life.</p>
+        </div>
+        <p class="reader__source">
+          <a href="https://www.goodreads.com/book/show/77203.The_Kite_Runner" target="_blank" rel="noopener noreferrer">About the book, The Kite Runner <span aria-hidden="true">↗</span></a>
+        </p>
+      </dialog>
+
+      <dialog id="letter-feynman" class="reader reader--magenta" aria-labelledby="letter-feynman-title">
+        <button class="reader__close" type="button" data-close aria-label="Close">×</button>
+        <p class="letter__no">Letter 03 · Richard Feynman</p>
+        <h4 id="letter-feynman-title" class="reader__title">To Arline, with love</h4>
+        <div class="reader__body">
+          <blockquote class="reader__glimpse">
+            <p>You, dead, are so much better than anyone else alive.</p>
+            <p>I love my wife. My wife is dead.</p>
+            <footer>Richard Feynman, October 17, 1946</footer>
+          </blockquote>
+          <p>A deeply personal letter Feynman wrote to his wife, Arline, more than a year after her death. He sealed it in an envelope, and it stayed unopened until after he died.</p>
+          <p>It's one of the most beautiful expressions of love, grief and longing I've read.</p>
+        </div>
+        <p class="reader__source">
+          <a href="https://news.lettersofnote.com/p/i-love-my-wife-my-wife-is-dead" target="_blank" rel="noopener noreferrer">Read the original letter on Letters of Note <span aria-hidden="true">↗</span></a>
+        </p>
+      </dialog>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section__label section__label--orange">Contact</h2>
+      <p class="contact__big">Have an idea, a question, or just want to chat? <span class="contact__hand">Say hello.</span></p>
+      <div class="contact__actions">
+        <button class="btn copy-email" type="button" data-email="darkaashe+1@gmail.com">
+          <span class="btn__label">Copy email</span>
+        </button>
+        <a class="btn btn--quiet" href="mailto:darkaashe+1@gmail.com">darkaashe+1@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with curiosity, coffee and a little bit of chaos.</p>
+    <p>© <span id="year">2026</span> Asish Kumar Ankam · <a href="#top">Back to top ↑</a></p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Return to sender · Asish</title>
+  <meta name="robots" content="noindex" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script>
+    (function () {
+      try {
+        var mode = localStorage.getItem("theme");
+        var dark = mode === "dark" || (mode !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..600&family=Instrument+Serif:ital@0;1&family=Caveat:wght@500&display=swap" rel="stylesheet" />
+  <!-- Self-contained styles so this page works at any URL depth -->
+  <style>
+    :root { --bg: #f9f9f9; --ink: #222; --muted: #5c5c5c; --paper: #f4e7c8; --edge: #ecdab0; --accent: #a8226f; --stamp: #1f5a96; }
+    [data-theme="dark"] { --bg: #151515; --ink: #ececec; --muted: #a8a8a8; --paper: #342a15; --edge: #43361b; --accent: #f0a3cf; --stamp: #9cc3ec; }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      min-height: 100dvh;
+      display: grid; place-items: center;
+      padding: 32px 20px;
+      background: var(--bg); color: var(--ink);
+      font-family: "Inter Tight", system-ui, sans-serif;
+      text-align: center;
+    }
+    .envelope {
+      position: relative;
+      width: min(320px, 80vw); aspect-ratio: 16 / 10;
+      margin: 0 auto 40px;
+      border-radius: 10px;
+      background: var(--paper);
+      box-shadow: 0 24px 50px -24px rgb(0 0 0 / 0.35);
+      transform: rotate(-4deg);
+      animation: drift 5s ease-in-out infinite;
+    }
+    .envelope::before {
+      content: ""; position: absolute; inset: 0;
+      border-radius: 10px;
+      background: linear-gradient(to bottom right, transparent 49.5%, var(--edge) 50%) left / 50% 100% no-repeat,
+                  linear-gradient(to bottom left, transparent 49.5%, var(--edge) 50%) right / 50% 100% no-repeat;
+      opacity: 0.9;
+    }
+    .envelope::after {
+      content: ""; position: absolute; left: 0; right: 0; top: 0; height: 58%;
+      background: var(--edge);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      border-radius: 10px 10px 0 0;
+    }
+    .stamp {
+      position: absolute; top: 14px; right: 16px; z-index: 2;
+      width: 42px; height: 50px;
+      border: 2px dashed var(--stamp);
+      border-radius: 4px;
+      color: var(--stamp);
+      font-family: "Instrument Serif", serif; font-style: italic; font-size: 20px;
+      display: grid; place-items: center;
+    }
+    .mark {
+      position: absolute; left: 50%; bottom: 18px; z-index: 2;
+      transform: translateX(-50%) rotate(-8deg);
+      padding: 4px 12px;
+      border: 2px solid var(--accent); border-radius: 6px;
+      color: var(--accent);
+      font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .eyebrow { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+    h1 {
+      margin: 10px 0 14px;
+      font-family: "Instrument Serif", Georgia, serif;
+      font-style: italic; font-weight: 400;
+      font-size: clamp(48px, 9vw, 96px); line-height: 0.95;
+    }
+    p.note { max-width: 26em; margin: 0 auto; color: var(--muted); font-size: 18px; line-height: 1.5; }
+    .hand { font-family: "Caveat", cursive; font-size: 1.35em; color: var(--accent); white-space: nowrap; }
+    a.home {
+      display: inline-flex; margin-top: 28px;
+      padding: 12px 24px; border-radius: 999px;
+      background: var(--ink); color: var(--bg);
+      font-weight: 500; text-decoration: none;
+      transition: transform 0.2s;
+    }
+    a.home:hover { transform: translateY(-2px); }
+    @keyframes drift { 0%, 100% { transform: rotate(-4deg) translateY(0); } 50% { transform: rotate(-2deg) translateY(-8px); } }
+    @media (prefers-reduced-motion: reduce) { .envelope { animation: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="envelope" aria-hidden="true">
+      <span class="stamp">A.</span>
+      <span class="mark">Address unknown</span>
+    </div>
+    <p class="eyebrow">404 · Page not found</p>
+    <h1>Return to sender.</h1>
+    <p class="note">This page doesn't exist, or the letter got lost on the way. <span class="hand">It happens.</span></p>
+    <a class="home" href="/">Take me home</a>
+  </main>
+</body>
+</html>
