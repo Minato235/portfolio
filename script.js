@@ -245,9 +245,9 @@
     "One-Punch Man": { quote: "Human beings are strong because we have the ability to change ourselves.", attribution: "Saitama" },
     "Mob Psycho 100": { quote: "When things go south, it’s okay to run away!", attribution: "Reigen Arataka" },
     "Haikyu!!": { quote: "Talent is something you make bloom.", attribution: "Toru Oikawa" },
-    "Aoashi": { quote: "Learning to see the whole pitch." },
-    "Hajime no Ippo": { quote: "Finding out what strength really means." },
-    "Rising Impact": { quote: "A small-town kid with a very big swing." },
+    "Aoashi": { quote: "Learning to see the whole pitch.", plain: true },
+    "Hajime no Ippo": { quote: "Finding out what strength really means.", plain: true },
+    "Rising Impact": { quote: "A small-town kid with a very big swing.", plain: true },
     "5 Centimeters per Second": { quote: "The speed at which the sakura blossom petals fall…", attribution: "Akari Shinohara" },
     "Your Name": { quote: "I feel like I’m always searching for someone, or something." },
     "Suzume": { quote: "The future’s not that scary.", attribution: "Suzume Iwato" },
@@ -263,11 +263,26 @@
     const quote = document.createElement("span");
     quote.className = "watch__quote";
     quote.setAttribute("role", "tooltip");
-    quote.innerHTML = `<span class="watch__quote-text">“${entry.quote}”</span>${entry.attribution ? `<span class="watch__quote-attribution">— ${entry.attribution}</span>` : ""}`;
+    quote.innerHTML = `<span class="watch__quote-text">${entry.plain ? entry.quote : `“${entry.quote}”`}</span>${entry.attribution ? `<span class="watch__quote-attribution">— ${entry.attribution}</span>` : ""}`;
     item.appendChild(quote);
 
     item.setAttribute("aria-describedby", `watch-quote-${item.dataset.watchKey.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`);
     quote.id = item.getAttribute("aria-describedby");
+
+    const positionQuote = () => {
+      const itemRect = item.getBoundingClientRect();
+      const quoteWidth = Math.min(280, window.innerWidth - 32);
+      let left = itemRect.left + (itemRect.width - quoteWidth) / 2;
+      left = Math.max(16, Math.min(left, window.innerWidth - quoteWidth - 16));
+      let top = itemRect.top - 132;
+      if (top < 16) top = itemRect.bottom + 10;
+      quote.style.left = `${left}px`;
+      quote.style.top = `${top}px`;
+    };
+
+    item.addEventListener("pointerenter", positionQuote);
+    item.addEventListener("focus", positionQuote);
+    item.addEventListener("pointerdown", positionQuote);
 
     item.addEventListener("click", (event) => {
       event.stopPropagation();

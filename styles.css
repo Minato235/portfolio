@@ -977,9 +977,10 @@ a.letter { text-decoration: none; }
 .watch__meta { position: relative; z-index: 1; margin-top: 12px; color: var(--muted); }
 
 .watch__quote {
-  position: absolute;
+  position: fixed;
   z-index: 8;
-  max-width: min(280px, calc(100% - 32px));
+  width: 280px;
+  max-width: calc(100vw - 32px);
   display: grid;
   gap: 4px;
   padding: 12px 14px;
@@ -1002,15 +1003,6 @@ a.letter { text-decoration: none; }
   font-family: var(--font);
   font-size: 12px;
   letter-spacing: 0.02em;
-}
-.watch__card--hero .watch__quote {
-  left: 24px;
-  bottom: 88px;
-}
-.watch__card--blue .watch__quote,
-.watch__card--teal .watch__quote {
-  left: 24px;
-  bottom: 24px;
 }
 [data-watch-key]:focus-visible > .watch__quote,
 [data-watch-key].is-quote-open > .watch__quote {
@@ -1051,9 +1043,7 @@ a.letter { text-decoration: none; }
 .chips li:hover { background: var(--c); color: var(--c-bg); transform: translateY(-2px); }
 .chips li:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .chips li .watch__quote {
-  left: 0;
-  bottom: calc(100% + 8px);
-  width: 240px;
+  width: 280px;
 }
 
 /* Film tickets */
@@ -1077,9 +1067,7 @@ a.letter { text-decoration: none; }
   transition: transform 0.35s var(--ease);
 }
 .ticket .watch__quote {
-  left: 18px;
-  bottom: calc(100% + 10px);
-  width: 240px;
+  width: 280px;
 }
 .ticket::before {
   content: "";
@@ -1112,9 +1100,7 @@ a.letter { text-decoration: none; }
   outline-offset: -1.5px;
 }
 .never .watch__quote {
-  right: 18px;
-  bottom: calc(100% + 10px);
-  width: 260px;
+  width: 280px;
 }
 .never .watch__label { margin-bottom: 4px; }
 .never__icon { font-size: 30px; filter: grayscale(0.3); }
