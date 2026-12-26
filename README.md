@@ -2,7 +2,7 @@
 
 A zero-dependency static site (HTML + CSS + JS). The design is inspired by motherofalllists.com: off-white background, pastel color-coded pills, a big rotating shape in the hero, and expanding list rows for projects. Includes light/dark mode saved to `localStorage` and a one-click "Copy email" button with a toast.
 
-**Website:** https://portfolio-minato235.vercel.app
+**Website:** https://minato-235.vercel.app/
 
 ```
 .
