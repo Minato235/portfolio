@@ -234,23 +234,12 @@
     dialog.addEventListener("close", () => btn.focus());
   });
 
-  /* ---------- Local time ---------- */
-  // Set to your own IANA time zone, e.g. "America/New_York"
-  const TIME_ZONE = "America/New_York";
-  const timeEl = document.getElementById("local-time");
-  const tick = () => {
-    const now = new Date();
-    timeEl.textContent = now.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", timeZone: TIME_ZONE });
-    timeEl.dateTime = now.toISOString();
-  };
-  if (timeEl) { tick(); setInterval(tick, 30_000); }
-
   /* ---------- Footer year ---------- */
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 
   /* ---------- Scroll reveal ---------- */
-  const revealTargets = document.querySelectorAll(".about, .now__item, .row, .beyond p, .letters__head, .letters__grid li, .letters__outro, .notebook, .watch__card, .ticket, .never, .contact__big, .contact__actions");
+  const revealTargets = document.querySelectorAll(".about, .now__item, .row, .beyond p, .letters__head, .letters__grid li, .notebook, .watch__card, .ticket, .never, .contact__big, .contact__actions");
   if ("IntersectionObserver" in window && !reduceMotion) {
     const io = new IntersectionObserver(
       (entries) => {

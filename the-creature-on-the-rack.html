@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Creature on the Rack · Asish Kumar Ankam</title>
+  <meta name="description" content="An ordinary break room. An unexpected alien." />
+  <script>
+    (function () {
+      try {
+        var mode = localStorage.getItem("theme");
+        if (mode !== "light" && mode !== "dark") mode = "auto";
+        var theme = mode === "auto" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : mode;
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..400&family=Instrument+Serif:ital@0;1&family=Caveat:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="article-page">
+  <header class="article-header">
+    <a href="index.html#notebook" aria-label="Back to From my notebook">← Back to notebook</a>
+  </header>
+  <main>
+    <article class="article article--magenta" aria-labelledby="article-title">
+      <p class="article__eyebrow">From my notebook</p>
+      <h1 id="article-title" class="article__title">The Creature on the Rack</h1>
+      <p class="article__subtitle">An ordinary break room. An unexpected alien.</p>
+      <div class="article__body">
+        <p>One day, I noticed a strange little creature sitting on top of a rack. It had no legs, no eyes, a slim neck and a big nose. It wore a colourful red and blue T-shirt. Every time I pressed its nose, it made a tiny sound that I found surprisingly cute, especially in a quiet room.</p>
+      </div>
+      <p class="article__sign">Asish</p>
+    </article>
+  </main>
+</body>
+</html>

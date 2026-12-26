@@ -2,11 +2,16 @@
 
 A zero-dependency static site (HTML + CSS + JS). The design is inspired by motherofalllists.com: off-white background, pastel color-coded pills, a big rotating shape in the hero, and expanding list rows for projects. Includes light/dark mode saved to `localStorage` and a one-click "Copy email" button with a toast.
 
+**Website:** https://portfolio-minato235.vercel.app
+
 ```
 .
 ├── index.html      Content and markup
 ├── styles.css      Color tokens, layout, responsive rules
-├── script.js       Theme toggle, copy email + toast, hero shapes, active pill, clock, scroll reveal
+├── script.js       Theme toggle, copy email + toast, hero shapes, active pill, scroll reveal
+├── i-earn-in-dollars.html
+├── same-job-different-perspective.html
+├── the-creature-on-the-rack.html
 └── favicon.svg
 ```
 
@@ -15,10 +20,8 @@ A zero-dependency static site (HTML + CSS + JS). The design is inspired by mothe
 All text lives in `index.html`. Still to add (search for `Add when ready` in `index.html`):
 
 - Spotify / Apple Music and X links
-- Substack link when it launches (replace the "Substack · soon" item)
 - CueFlick link when it's public
 
-The clock uses `TIME_ZONE` in `script.js` (`America/New_York`).
 Project colors come from the class on each row: `row--blue`, `row--teal`, `row--magenta`, `row--gold`, `row--orange`.
 
 ## Link preview and 404
