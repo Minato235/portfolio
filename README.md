@@ -9,9 +9,6 @@ A zero-dependency static site (HTML + CSS + JS). The design is inspired by mothe
 ├── index.html      Content and markup
 ├── styles.css      Color tokens, layout, responsive rules
 ├── script.js       Theme toggle, copy email + toast, hero shapes, active pill, scroll reveal
-├── i-earn-in-dollars.html
-├── same-job-different-perspective.html
-├── the-creature-on-the-rack.html
 └── favicon.svg
 ```
 

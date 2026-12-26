@@ -234,6 +234,59 @@
     dialog.addEventListener("close", () => btn.focus());
   });
 
+  /* ---------- Anime & film quotes ---------- */
+  const watchQuotes = {
+    "Naruto": { quote: "Just give up on trying to make me give up!", attribution: "Naruto Uzumaki" },
+    "Attack on Titan": { quote: "My soldiers, fight!", attribution: "Erwin Smith" },
+    "Vinland Saga": { quote: "I have no enemies.", attribution: "Thorfinn" },
+    "Monster": { quote: "The only thing everyone is equal in is death.", attribution: "Johan Liebert" },
+    "Death Note": { quote: "I am justice!", attribution: "Light Yagami" },
+    "Solo Leveling": { quote: "Arise.", attribution: "Sung Jinwoo" },
+    "One-Punch Man": { quote: "Human beings are strong because we have the ability to change ourselves.", attribution: "Saitama" },
+    "Mob Psycho 100": { quote: "When things go south, it’s okay to run away!", attribution: "Reigen Arataka" },
+    "Haikyu!!": { quote: "Talent is something you make bloom.", attribution: "Toru Oikawa" },
+    "Aoashi": { quote: "Learning to see the whole pitch." },
+    "Hajime no Ippo": { quote: "Finding out what strength really means." },
+    "Rising Impact": { quote: "A small-town kid with a very big swing." },
+    "5 Centimeters per Second": { quote: "The speed at which the sakura blossom petals fall…", attribution: "Akari Shinohara" },
+    "Your Name": { quote: "I feel like I’m always searching for someone, or something." },
+    "Suzume": { quote: "The future’s not that scary.", attribution: "Suzume Iwato" },
+    "A Silent Voice": { quote: "I want you to help me live.", attribution: "Shoya Ishida" },
+    "Grave of the Fireflies": { quote: "Why do fireflies have to die so soon?", attribution: "Setsuko" }
+  };
+
+  const watchItems = [...document.querySelectorAll("[data-watch-key]")];
+  watchItems.forEach((item) => {
+    const entry = watchQuotes[item.dataset.watchKey];
+    if (!entry) return;
+
+    const quote = document.createElement("span");
+    quote.className = "watch__quote";
+    quote.setAttribute("role", "tooltip");
+    quote.innerHTML = `<span class="watch__quote-text">“${entry.quote}”</span>${entry.attribution ? `<span class="watch__quote-attribution">— ${entry.attribution}</span>` : ""}`;
+    item.appendChild(quote);
+
+    item.setAttribute("aria-describedby", `watch-quote-${item.dataset.watchKey.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`);
+    quote.id = item.getAttribute("aria-describedby");
+
+    item.addEventListener("click", (event) => {
+      event.stopPropagation();
+      document.querySelectorAll("[data-watch-key].is-quote-open").forEach((open) => {
+        if (open !== item) open.classList.remove("is-quote-open");
+      });
+      item.classList.toggle("is-quote-open");
+    });
+  });
+
+  document.addEventListener("pointerdown", (event) => {
+    if (event.target.closest("[data-watch-key]")) return;
+    document.querySelectorAll("[data-watch-key].is-quote-open").forEach((item) => item.classList.remove("is-quote-open"));
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    document.querySelectorAll("[data-watch-key].is-quote-open").forEach((item) => item.classList.remove("is-quote-open"));
+  });
+
   /* ---------- Footer year ---------- */
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
