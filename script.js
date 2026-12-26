@@ -274,10 +274,13 @@
       const quoteWidth = Math.min(280, window.innerWidth - 32);
       let left = itemRect.left + (itemRect.width - quoteWidth) / 2;
       left = Math.max(16, Math.min(left, window.innerWidth - quoteWidth - 16));
-      let top = itemRect.top - 132;
+      const quoteHeight = quote.offsetHeight || 80;
+      let top = itemRect.top - quoteHeight - 10;
       if (top < 16) top = itemRect.bottom + 10;
+      top = Math.min(top, window.innerHeight - quoteHeight - 16);
       quote.style.left = `${left}px`;
       quote.style.top = `${top}px`;
+      quote.style.width = `${quoteWidth}px`;
     };
 
     item.addEventListener("pointerenter", positionQuote);
